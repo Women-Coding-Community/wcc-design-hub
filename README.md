@@ -11,8 +11,8 @@ The official design system for the Women Coding Community platform.
 - Spacing and layout principles
 
 ### Design Files
-- **Figma - Design Guideline**: [WCC Designs]([link-to-figma](figma.com/design/ncdevYZK7NGuTK3hc6mP4e/WCC-Designs---UI-UX-Style-Guide))
-- **Figma - Platform**: [Platform Phase 1]([link-to-figma](https://www.figma.com/design/nYZhN7otfli4ry6SJplKRf/WCC-Platform---Phase-1))
+- **Figma - Design Guideline**: [WCC Designs](figma.com/design/ncdevYZK7NGuTK3hc6mP4e/WCC-Designs---UI-UX-Style-Guide)
+- **Figma - Platform**: [Platform Phase 1](https://www.figma.com/design/nYZhN7otfli4ry6SJplKRf/WCC-Platform---Phase-1)
 
 ## Related Repositories
 
@@ -41,4 +41,4 @@ This repository serves as a learning opportunity for community members to:
 
 ## 📄 License
 
-[LICENSE]
+MIT license
